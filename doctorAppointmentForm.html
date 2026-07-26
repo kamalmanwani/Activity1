@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Dental Checkup Form</title>
+</head>
+<body>
+
+  <h1>🦷 Dental Checkup Form</h1>
+  <p>Please complete the form below to schedule your dental appointment.</p>
+  <hr>
+
+  <form>
+
+    <fieldset>
+      <legend>Patient Information</legend>
+
+      <label>Full Name</label><br>
+      <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+      <label>Patient Number</label><br>
+      <input type="password" id="patientNo" placeholder="Enter your patient number"><br><br>
+
+      <label>Date of Birth</label><br>
+      <input type="date" id="dob"><br>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Appointment Details</legend>
+
+      <label>Select a Dentist</label><br>
+      <select id="dentist">
+        <option value="">-- Select a dentist --</option>
+        <option value="dr-sharma">Dr. Sharma</option>
+        <option value="dr-mehta">Dr. Mehta</option>
+        <option value="dr-gupta">Dr. Gupta</option>
+      </select><br><br>
+
+      <label>Reason for Visit</label><br>
+      <input type="radio" name="reason" value="cleaning"> Teeth Cleaning<br>
+      <input type="radio" name="reason" value="cavity"> Cavity Check<br>
+      <input type="radio" name="reason" value="braces"> Braces Consultation<br>
+      <input type="radio" name="reason" value="pain"> Toothache<br><br>
+
+      <label>Additional Information</label><br>
+      <textarea id="notes" rows="3" cols="35" placeholder="Write any concerns here..."></textarea><br>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Preferred Appointment Day</legend>
+
+      <input type="checkbox" value="tue"> Tuesday<br>
+      <input type="checkbox" value="thu"> Thursday<br>
+      <input type="checkbox" value="sat"> Saturday<br>
+
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Book Appointment">
+
+  </form>
+
+</body>
+</html>
